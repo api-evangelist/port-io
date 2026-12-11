@@ -72,9 +72,8 @@ Port is an Internal Developer Portal built around an API-first software catalog,
 
 Everything profiled for Port is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/port-io/](https://apis.io/providers/port-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (32)
+### APIs (37)
 
-- [Port REST API](https://apis.io/apis/port-io/rest-api/) — Public REST API for the Port platform. Bearer-token authenticated (3-hour tokens minted from Port credentials), with regional base URLs for EU and US…
 - [Port Blueprints API](https://apis.io/apis/port-io/blueprints/) — Endpoints to create, read, update, and delete blueprints - the schemas that define an organization's data model in the Port catalog (services, environments,…
 - [Port Entities API](https://apis.io/apis/port-io/entities/) — Endpoints to create, search, update, and delete entities (instances of a blueprint) in the Port catalog, plus bulk operations and relations.
 - [Port Actions API](https://apis.io/apis/port-io/actions/) — Endpoints to manage self-service actions on blueprints and entities - day-2 operations, scaffolding, and workflows that developers run from the Port UI or…
@@ -106,6 +105,12 @@ Everything profiled for Port is published on APIs.io rather than in this reposit
 - [Port Teams API](https://apis.io/apis/port-io/port-io-teams-api/) — The Teams API from Port — 2 operation(s) for teams.
 - [Port Users API](https://apis.io/apis/port-io/port-io-users-api/) — The Users API from Port — 5 operation(s) for users.
 - [Port Webhook API](https://apis.io/apis/port-io/port-io-webhook-api/) — The Webhook API from Port — 3 operation(s) for webhook.
+- [Port Billing API](https://apis.io/apis/port-io/port-io-billing-api/) — The Billing API from Port, for billing.
+- [Port Catalog auto discovery API](https://apis.io/apis/port-io/port-io-catalog-auto-discovery-api/) — The Catalog auto discovery API from Port, for catalog auto discovery.
+- [Port LLM management API](https://apis.io/apis/port-io/port-io-llm-management-api/) — The LLM management API from Port, for llm management.
+- [Port MCP Connectors API](https://apis.io/apis/port-io/port-io-mcp-connectors-api/) — The MCP Connectors API from Port, for mcp connectors.
+- [Port Plugin API](https://apis.io/apis/port-io/port-io-plugin-api/) — The Plugin API from Port, for plugin.
+- [Port Workflows API](https://apis.io/apis/port-io/port-io-workflows-api/) — The Workflows API from Port, for workflows.
 
 ### Published properties
 
@@ -115,7 +120,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Port Io Agentic Access](https://apis.io/agentic-access/port-io/port-io-agentic-access/)
+- [Port Agentic Access](https://apis.io/agentic-access/port-io/port-io-agentic-access/)
+
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [Entities query](https://apis.io/schemas/port-io/port-io-def-1/)
+- [Search identifier query](https://apis.io/schemas/port-io/port-io-def-5/)
+- [Search relations query](https://apis.io/schemas/port-io/port-io-def-6/)
+- [Entities query](https://apis.io/schemas/port-io/port-io-def-7/)
+- [/schemas/widgets](https://apis.io/schemas/port-io/port-io-def-8/)
+- [Entities query](https://apis.io/schemas/port-io/port-io-docs-7a3cf54e1033d621-schema0/)
+- [docs_e12114b533d7eb4d___schema0](https://apis.io/schemas/port-io/port-io-docs-e12114b533d7eb4d-schema0/)
+- [Entities query](https://apis.io/schemas/port-io/port-io-docs-e12114b533d7eb4d-schema1/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Port Io Context](https://apis.io/jsonld/port-io/port-io-context/)
 
 #### Collections (3)
 
@@ -125,32 +149,38 @@ Postman and Open Collection request collections.
 - [Port REST Blueprints API](https://apis.io/collections/port-io/open-port-io-blueprints-api/)
 - [Port REST Blueprints Entities API](https://apis.io/collections/port-io/open-port-io-entities-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Port API Rules](https://apis.io/rules/port-io/port-io-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Port Io Authentication](https://apis.io/security/port-io/port-io-authentication/)
-- [Port Io Domain Security](https://apis.io/security/port-io/port-io-domain-security/)
-- [Port Io Trust Center](https://apis.io/security/port-io/port-io-trust-center/)
-- [Port Io Vulnerability Disclosure](https://apis.io/security/port-io/port-io-vulnerability-disclosure/)
+- [Port Authentication](https://apis.io/security/port-io/port-io-authentication/)
+- [Port Domain Security](https://apis.io/security/port-io/port-io-domain-security/)
+- [Port Trust Center](https://apis.io/security/port-io/port-io-trust-center/)
+- [Port Vulnerability Disclosure](https://apis.io/security/port-io/port-io-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Port Io Plans Pricing](https://apis.io/plans/port-io/port-io-plans-pricing/)
+- [Port Plans Pricing](https://apis.io/plans/port-io/port-io-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Port Io Rate Limits](https://apis.io/rate-limits/port-io/port-io-rate-limits/)
+- [Port Rate Limits](https://apis.io/rate-limits/port-io/port-io-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Port Io Finops](https://apis.io/finops/port-io/port-io-finops/)
+- [Port Finops](https://apis.io/finops/port-io/port-io-finops/)
 
 ## Where to find this API
 
@@ -158,37 +188,46 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.port.io/)
 - [Documentation](https://docs.port.io/)
+- [Getting started](https://docs.port.io/agent-management/port-mcp-server/installation/)
+- [API reference](https://docs.port.io/api-reference/port-api/)
+- [Pricing](https://www.port.io/pricing)
+- [Support](https://www.port.io/support)
+- [Blog](https://www.port.io/blog)
+- [Compliance](https://www.port.io/security)
+- [Terms of service](https://www.port.io/legal/terms-of-service)
+- [Privacy policy](https://www.port.io/legal/privacy-policy)
+- [Status](https://status.port.io/)
 
 ## API Evangelist rating
 
-**Kin Score 26.0** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 36.8 |
+| Contract quality | 53.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 13.2 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 23.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -196,7 +235,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
