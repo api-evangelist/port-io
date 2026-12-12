@@ -122,10 +122,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Port Agentic Access](https://apis.io/agentic-access/port-io/port-io-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (21)
 
 The data models the API reads and writes.
 
+- [api.GetLogsResponse](https://apis.io/schemas/port-io/port-io-api-get-logs-response/)
+- [createAndGetPluginUploadUrlResponse](https://apis.io/schemas/port-io/port-io-create-and-get-plugin-upload-url-response/)
+- [createWorkflowBodyInput](https://apis.io/schemas/port-io/port-io-create-workflow-body-input/)
 - [Entities query](https://apis.io/schemas/port-io/port-io-def-1/)
 - [Search identifier query](https://apis.io/schemas/port-io/port-io-def-5/)
 - [Search relations query](https://apis.io/schemas/port-io/port-io-def-6/)
@@ -134,6 +137,16 @@ The data models the API reads and writes.
 - [Entities query](https://apis.io/schemas/port-io/port-io-docs-7a3cf54e1033d621-schema0/)
 - [docs_e12114b533d7eb4d___schema0](https://apis.io/schemas/port-io/port-io-docs-e12114b533d7eb4d-schema0/)
 - [Entities query](https://apis.io/schemas/port-io/port-io-docs-e12114b533d7eb4d-schema1/)
+- [finalizePluginUploadBodyInput](https://apis.io/schemas/port-io/port-io-finalize-plugin-upload-body-input/)
+- [getPluginByIdentifierResponse](https://apis.io/schemas/port-io/port-io-get-plugin-by-identifier-response/)
+- [listPluginsResponse](https://apis.io/schemas/port-io/port-io-list-plugins-response/)
+- [updatePluginMetadataBodyInput](https://apis.io/schemas/port-io/port-io-update-plugin-metadata-body-input/)
+- [updatePluginMetadataResponse](https://apis.io/schemas/port-io/port-io-update-plugin-metadata-response/)
+- [updateWorkflowBodyInput](https://apis.io/schemas/port-io/port-io-update-workflow-body-input/)
+- [userInputs](https://apis.io/schemas/port-io/port-io-user-inputs/)
+- [workflow](https://apis.io/schemas/port-io/port-io-workflow/)
+- [workflowRun](https://apis.io/schemas/port-io/port-io-workflow-run/)
+- [workflowRunListItem](https://apis.io/schemas/port-io/port-io-workflow-run-list-item/)
 
 #### JSON-LD (1)
 
